@@ -1,0 +1,23 @@
+# 制作过程、内部校验与本地工具
+work/
+qa/
+.tools/
+
+# 不发布的视频成品
+*.mp4
+
+# 缓存与系统文件
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# 私有配置与凭据
+.env
+.env.*
+!.env.example
+credentials*.json
+secrets*.json
+*.pem
+*.key
+*.p12
